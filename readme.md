@@ -1,2 +1,2 @@
 #Git un Github kurss .      
-Mācamies strādāt Git ar zariem (branch)”
+Mācamies strādāt Git ar zariem (branch)
